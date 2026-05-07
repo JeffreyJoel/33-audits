@@ -3,9 +3,9 @@
       {
         "source": "/:path*",
         "has": [
-          { "type": "host", "value": "33audits.xyz" }
+          { "type": "host", "value": "www.33audits.xyz" }
         ],
-        "destination": "https:/33labs.ai/:path*",
+        "destination": "https://www.33labs.ai/:path*",
         "permanent": true
       }
     ]
