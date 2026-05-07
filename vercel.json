@@ -1,0 +1,12 @@
+{
+    "redirects": [
+      {
+        "source": "/:path*",
+        "has": [
+          { "type": "host", "value": "33audits.xyz" }
+        ],
+        "destination": "https:/33labs.ai/:path*",
+        "permanent": true
+      }
+    ]
+  }
